@@ -1,0 +1,84 @@
+body
+{
+    background-color: aquamarine;
+}
+            .head
+            {
+                text-align: center;
+               
+            }
+            .container
+            {
+                align-self: center;
+                padding: 10px;
+                margin-left: 30% ;
+                font-size: large;
+            }
+            input[type="text"] {
+                font-size: 15px;   
+                 width: 250px;      
+                  height: 30px;   
+                  border-bottom-color:brown;  
+                  }
+
+                  input[type="email"] {
+                font-size: 15px;   
+                 width: 250px;      
+                  height: 30px;   
+                  border-bottom-color:brown;  
+                  }
+                 
+                  input[type="password"] {
+                font-size: 15px;   
+                 width: 250px;      
+                  height: 30px;   
+                  border-bottom-color:brown;  
+                  }
+
+                  button {
+                font-size: 20px;   
+                 width: 150px;      
+                  height: 30px;   
+                  border-radius: 10px;  
+                  background-color: #a8e741;
+                  }
+
+                  a {
+                font-size: 20px;   
+                 width: 150px;      
+                  height: 30px;   
+                  border-radius: 10px;  
+                  background-color: #a8e741;
+                  }
+
+                   button:hover {
+                     background-color: #373f38;
+                   } 
+
+                    input[type="file"] {
+                       display: none;
+                     }
+                   
+                     .custom-file-upload {
+                         display: inline-block;
+                      padding: 10px 20px;
+                      cursor: pointer;
+                      background-color: #a8e741;
+                      color: white;
+                      border-radius: 6px;
+                     }
+
+
+
+
+                  .custom-file-upload:hover {
+                     background-color: #373f38;
+                   }      
+
+            .forms
+            {
+                margin-left: 25%;
+                 width: 50%;
+                background-color: bisque;
+                padding: 30px;
+            }
